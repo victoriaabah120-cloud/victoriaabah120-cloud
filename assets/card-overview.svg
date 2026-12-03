@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-label="OVERVIEW">
 <rect x="0.5" y="0.5" width="619" height="259" rx="18" fill="#101A2B" stroke="#22314B"/>
-<text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#E8B33C">OVERVIEW</text>
-<rect x="32" y="55" width="30" height="3" rx="1.5" fill="#E8B33C"/>
+<text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#34D399">OVERVIEW</text>
+<rect x="32" y="55" width="30" height="3" rx="1.5" fill="#34D399"/>
 <text x="588" y="44" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4" fill="#8FA1BC">UPDATED 03 DEC 2026</text>
-<text x="120" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">216</text>
-<text x="120" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#E8B33C">CONTRIBUTIONS</text>
+<text x="120" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">236</text>
+<text x="120" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#34D399">CONTRIBUTIONS</text>
 <text x="120" y="190" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.2" fill="#8FA1BC">LAST 12 MONTHS</text>
 <line x1="215" y1="112" x2="215" y2="200" stroke="#22314B"/>
 <text x="310" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">10</text>
-<text x="310" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#E8B33C">PUBLIC</text>
+<text x="310" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#34D399">PUBLIC</text>
 <text x="310" y="190" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.2" fill="#8FA1BC">REPOSITORIES</text>
 <line x1="405" y1="112" x2="405" y2="200" stroke="#22314B"/>
 <text x="500" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">5</text>
-<text x="500" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#E8B33C">DAY</text>
+<text x="500" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#34D399">DAY</text>
 <text x="500" y="190" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.2" fill="#8FA1BC">LONGEST STREAK</text>
 <text x="32" y="234" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">Current streak: 1 day  ·  public and private contributions</text>
 </svg>
