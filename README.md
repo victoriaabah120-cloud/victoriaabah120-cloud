@@ -12,10 +12,6 @@ Most of my work sits where AI meets product: retrieval pipelines that answer que
 
 I learn by shipping. Every project below is one I designed and built myself.
 
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal window: whoami prints victoria abah, software engineer, python developer, ai engineer; focus describes building AI products end to end with FastAPI, Supabase and retrieval pipelines; projects lists pathsync, vicora-ai, studyforge, rag-chatbot, campusflow and shrine-runner" />
-</div>
-
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
 ## 🛠️ Tech Stack
