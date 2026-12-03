@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/banner.svg" alt="Victoria Abah: Software Engineer, Python Developer, AI Engineer" width="100%" />
   <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=E8B33C&center=true&vCenter=true&width=780&height=60&lines=Software+Engineer;Python+Developer;AI+Engineer;Backend+Developer;AI+Application+Builder" alt="Animated line cycling through: Software Engineer, Python Developer, AI Engineer, Backend Developer, AI Application Builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=34D399&center=true&vCenter=true&width=780&height=60&lines=Software+Engineer;Python+Developer;AI+Engineer;Backend+Developer;AI+Application+Builder" alt="Animated line cycling through: Software Engineer, Python Developer, AI Engineer, Backend Developer, AI Application Builder" />
 </div>
 
 ## Hi, I'm Victoria Abah
@@ -18,46 +18,46 @@ I learn by shipping. Every project below is one I designed and built myself.
 
 ### Languages
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=E8B33C)
-![SQL](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=E8B33C)
-![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E8B33C)
-![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css&logoColor=E8B33C)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=34D399)
+![SQL](https://img.shields.io/badge/SQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=34D399)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=34D399)
+![CSS3](https://img.shields.io/badge/CSS3-0B1220?style=for-the-badge&logo=css&logoColor=34D399)
 
 ### Frontend
 
-![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=E8B33C)
-![Vite](https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=E8B33C)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=E8B33C)
-![Canvas](https://img.shields.io/badge/Canvas%20API-0B1220?style=for-the-badge&logo=html5&logoColor=E8B33C)
+![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=34D399)
+![Vite](https://img.shields.io/badge/Vite-0B1220?style=for-the-badge&logo=vite&logoColor=34D399)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0B1220?style=for-the-badge&logo=tailwindcss&logoColor=34D399)
+![Canvas](https://img.shields.io/badge/Canvas%20API-0B1220?style=for-the-badge&logo=html5&logoColor=34D399)
 
 ### Backend and APIs
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=E8B33C)
-![Pydantic](https://img.shields.io/badge/Pydantic-0B1220?style=for-the-badge&logo=pydantic&logoColor=E8B33C)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=34D399)
+![Pydantic](https://img.shields.io/badge/Pydantic-0B1220?style=for-the-badge&logo=pydantic&logoColor=34D399)
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-0B1220?style=for-the-badge)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1220?style=for-the-badge)
-![Supabase Auth](https://img.shields.io/badge/Supabase%20Auth-0B1220?style=for-the-badge&logo=supabase&logoColor=E8B33C)
+![Supabase Auth](https://img.shields.io/badge/Supabase%20Auth-0B1220?style=for-the-badge&logo=supabase&logoColor=34D399)
 
 ### AI and Data
 
 ![Groq](https://img.shields.io/badge/Groq%20API-0B1220?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-0B1220?style=for-the-badge)
-![sentence-transformers](https://img.shields.io/badge/sentence--transformers-0B1220?style=for-the-badge&logo=huggingface&logoColor=E8B33C)
-![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=E8B33C)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-0B1220?style=for-the-badge&logo=huggingface&logoColor=34D399)
+![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=34D399)
 ![pypdf](https://img.shields.io/badge/pypdf%20Extraction-0B1220?style=for-the-badge)
 
 ### Databases
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=E8B33C)
-![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=E8B33C)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1220?style=for-the-badge&logo=postgresql&logoColor=34D399)
+![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=34D399)
 
 ### Tools and Deployment
 
-![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=E8B33C)
-![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C)
-![Render](https://img.shields.io/badge/Render-0B1220?style=for-the-badge&logo=render&logoColor=E8B33C)
-![unittest](https://img.shields.io/badge/unittest-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
+![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=34D399)
+![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=34D399)
+![Render](https://img.shields.io/badge/Render-0B1220?style=for-the-badge&logo=render&logoColor=34D399)
+![unittest](https://img.shields.io/badge/unittest-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
@@ -103,13 +103,13 @@ An AI career development platform, in active development. PathSync is built to h
 
 The stack is a FastAPI backend with a Supabase Postgres database and Groq-powered AI features, and a React + Vite frontend that renders AI answers as real Markdown and maths instead of raw symbols, with sanitising in place. Authentication and data access run through Supabase, and the app is deployed on Render.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=E8B33C)
-![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=E8B33C)
-![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=E8B33C)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=34D399)
+![React](https://img.shields.io/badge/React-0B1220?style=for-the-badge&logo=react&logoColor=34D399)
+![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=34D399)
 ![Groq](https://img.shields.io/badge/Groq-0B1220?style=for-the-badge)
 
-<a href="https://github.com/victoriaabah120-cloud/PathSync"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the PathSync repository on GitHub" /></a>
-<a href="https://pathsync-frontend-ddee.onrender.com"><img src="https://img.shields.io/badge/Live-App-E8B33C?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live PathSync app" /></a>
+<a href="https://github.com/victoriaabah120-cloud/PathSync"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the PathSync repository on GitHub" /></a>
+<a href="https://pathsync-frontend-ddee.onrender.com"><img src="https://img.shields.io/badge/Live-App-34D399?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live PathSync app" /></a>
 
 ### 2. [VICORA AI](https://github.com/victoriaabah120-cloud/vic-chatbot)
 
@@ -117,43 +117,43 @@ The stack is a FastAPI backend with a Supabase Postgres database and Groq-powere
 
 An AI assistant built to make learning and everyday problem solving easier. It holds multiple conversations with saved history, reads uploaded documents, generates images, searches the web for current information, speaks replies aloud in voice mode and shares conversations. The backend is FastAPI with Supabase for authentication and storage, on top of Groq for the models, with a lightweight JavaScript frontend.
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=E8B33C)
-![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=E8B33C)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=34D399)
+![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=34D399)
 ![Groq](https://img.shields.io/badge/Groq-0B1220?style=for-the-badge)
 
-<a href="https://github.com/victoriaabah120-cloud/vic-chatbot"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the VICORA AI repository on GitHub" /></a>
-<a href="https://vic-chatbot-frontend.onrender.com"><img src="https://img.shields.io/badge/Live-App-E8B33C?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live VICORA AI app" /></a>
+<a href="https://github.com/victoriaabah120-cloud/vic-chatbot"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the VICORA AI repository on GitHub" /></a>
+<a href="https://vic-chatbot-frontend.onrender.com"><img src="https://img.shields.io/badge/Live-App-34D399?style=for-the-badge&logo=render&logoColor=0B1220" alt="Open the live VICORA AI app" /></a>
 
 ### 3. [StudyForge](https://github.com/victoriaabah120-cloud/StudyForge)
 
 An AI study assistant that turns your own notes and PDFs into quizzes, flashcards and answers. Built with FastAPI and Supabase, with PDF text extraction feeding Groq for question and answer generation, and a test suite around the API layer.
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=E8B33C)
-![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=E8B33C)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1220?style=for-the-badge&logo=fastapi&logoColor=34D399)
+![Supabase](https://img.shields.io/badge/Supabase-0B1220?style=for-the-badge&logo=supabase&logoColor=34D399)
 ![Groq](https://img.shields.io/badge/Groq-0B1220?style=for-the-badge)
 
-<a href="https://github.com/victoriaabah120-cloud/StudyForge"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the StudyForge repository on GitHub" /></a>
+<a href="https://github.com/victoriaabah120-cloud/StudyForge"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the StudyForge repository on GitHub" /></a>
 
 ### 4. [RAG-chatbot](https://github.com/victoriaabah120-cloud/RAG-chatbot)
 
 Retrieval-augmented generation built from first principles, one module at a time: PDF loading, text chunking, sentence-transformer embeddings, a NumPy similarity store and grounded answers from Groq. The point was to understand every step rather than import a framework that hides them.
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
-![sentence-transformers](https://img.shields.io/badge/sentence--transformers-0B1220?style=for-the-badge&logo=huggingface&logoColor=E8B33C)
-![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=E8B33C)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
+![sentence-transformers](https://img.shields.io/badge/sentence--transformers-0B1220?style=for-the-badge&logo=huggingface&logoColor=34D399)
+![NumPy](https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=34D399)
 
-<a href="https://github.com/victoriaabah120-cloud/RAG-chatbot"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the RAG-chatbot repository on GitHub" /></a>
+<a href="https://github.com/victoriaabah120-cloud/RAG-chatbot"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the RAG-chatbot repository on GitHub" /></a>
 
 ### 5. [CampusFlow Zenith](https://github.com/victoriaabah120-cloud/campusflow-Zenith)
 
 A campus helpdesk ticketing system for raising, prioritising and tracking support tickets. It has a validated JSON storage layer, priority scoring, reporting and a command line interface, all covered by a unittest suite across storage, tickets, workflow, reports and the CLI.
 
-![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
-![unittest](https://img.shields.io/badge/unittest-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
+![Python](https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
+![unittest](https://img.shields.io/badge/unittest-0B1220?style=for-the-badge&logo=python&logoColor=34D399)
 
-<a href="https://github.com/victoriaabah120-cloud/campusflow-Zenith"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the CampusFlow Zenith repository on GitHub" /></a>
+<a href="https://github.com/victoriaabah120-cloud/campusflow-Zenith"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the CampusFlow Zenith repository on GitHub" /></a>
 
 ### 6. [Shrine Runner](https://github.com/victoriaabah120-cloud/Hex-dash)
 
@@ -161,12 +161,12 @@ A campus helpdesk ticketing system for raising, prioritising and tracking suppor
 
 A 2D endless runner that plays in the browser. You are the thief who took the relic from the witch's shrine, and she woke up. Canvas rendering, a three-scene intro, keyboard and touch controls, all in a single self-contained HTML file with no build step.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=E8B33C)
-![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=E8B33C)
-![Canvas](https://img.shields.io/badge/Canvas%20API-0B1220?style=for-the-badge&logo=html5&logoColor=E8B33C)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1220?style=for-the-badge&logo=javascript&logoColor=34D399)
+![HTML5](https://img.shields.io/badge/HTML5-0B1220?style=for-the-badge&logo=html5&logoColor=34D399)
+![Canvas](https://img.shields.io/badge/Canvas%20API-0B1220?style=for-the-badge&logo=html5&logoColor=34D399)
 
-<a href="https://github.com/victoriaabah120-cloud/Hex-dash"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C" alt="Open the Shrine Runner repository on GitHub" /></a>
-<a href="https://victoriaabah120-cloud.github.io/Hex-dash/"><img src="https://img.shields.io/badge/Play-Now-E8B33C?style=for-the-badge&logo=githubpages&logoColor=0B1220" alt="Play Shrine Runner in the browser" /></a>
+<a href="https://github.com/victoriaabah120-cloud/Hex-dash"><img src="https://img.shields.io/badge/View-Repository-0B1220?style=for-the-badge&logo=github&logoColor=34D399" alt="Open the Shrine Runner repository on GitHub" /></a>
+<a href="https://victoriaabah120-cloud.github.io/Hex-dash/"><img src="https://img.shields.io/badge/Play-Now-34D399?style=for-the-badge&logo=githubpages&logoColor=0B1220" alt="Play Shrine Runner in the browser" /></a>
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
