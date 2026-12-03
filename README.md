@@ -17,7 +17,7 @@ I'm a software engineer and AI developer. I build products end to end: a Python 
 
 Most of my work sits where AI meets product: retrieval pipelines that answer questions from real documents, language model features that stay grounded in the source material, and the authentication, storage and deployment work that turns a demo into something people can actually use.
 
-I learn by shipping. Every project below is one I designed, built and deployed myself.
+I learn by shipping. Every project below is one I designed and built myself.
 
 </td>
   </tr>
@@ -65,7 +65,6 @@ I learn by shipping. Every project below is one I designed, built and deployed m
 
 ![Git](https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=E8B33C)
 ![GitHub](https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=E8B33C)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0B1220?style=for-the-badge&logo=githubactions&logoColor=E8B33C)
 ![Render](https://img.shields.io/badge/Render-0B1220?style=for-the-badge&logo=render&logoColor=E8B33C)
 ![unittest](https://img.shields.io/badge/unittest-0B1220?style=for-the-badge&logo=python&logoColor=E8B33C)
 
@@ -91,7 +90,7 @@ I'm currently focused on:
 - Retrieval quality: chunking, embeddings and grounded answers in my RAG work
 - Backend architecture that stays correct under real use: authentication, row-level security and per-school data isolation
 - Writing Python with tests around the storage and validation layers before the features go on top
-- Shipping smaller experiments in public rather than polishing them in private
+- Turning small experiments into tools people can actually open and use
 
 ## 🧩 Featured Projects
 
@@ -164,7 +163,7 @@ A 2D endless runner that plays in the browser. You are the thief who took the re
 
 ## 🔗 Connect With Me
 
-I'm open to software engineering and AI engineering work, and to conversations about retrieval, backend design and building products in public.
+If you're working on something in retrieval, backend design or AI products, I'd like to hear about it.
 
 |  |  |
 | :-- | :-- |
