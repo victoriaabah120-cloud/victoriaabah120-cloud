@@ -28,7 +28,7 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
 PANEL = "#101A2B"
 BORDER = "#22314B"
-GOLD = "#E8B33C"
+GOLD = "#34D399"
 TEXT = "#E6EDF7"
 MUTED = "#8FA1BC"
 TRACK = "#1B2940"
