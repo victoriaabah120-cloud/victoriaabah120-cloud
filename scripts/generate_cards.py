@@ -6,8 +6,8 @@ four SVG cards into assets/. Run it locally with a token:
 
     GITHUB_TOKEN=ghp_xxx python scripts/generate_cards.py
 
-In GitHub Actions the built-in GITHUB_TOKEN is used (see
-.github/workflows/profile-cards.yml), so the cards stay current.
+The token only needs public read access. Re-run it whenever the numbers
+should be refreshed, then commit the regenerated SVGs in assets/.
 """
 
 from __future__ import annotations
