@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230" role="img" aria-label="TECHNICAL SKILLS">
+<rect x="0.5" y="0.5" width="619" height="229" rx="18" fill="#101A2B" stroke="#22314B"/>
+<text x="32" y="42" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="3" fill="#E8B33C">TECHNICAL SKILLS</text>
+<rect x="32" y="53" width="30" height="3" rx="1.5" fill="#E8B33C"/>
+<text x="588" y="42" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="1.4" fill="#8FA1BC">BY TRACKED BYTES</text>
+<text x="32" y="84" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF7">JavaScript</text>
+<text x="588" y="84" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA1BC">46.5%</text>
+<rect x="32" y="91" width="552" height="6" rx="3" fill="#1B2940"/>
+<rect x="32" y="91" width="256.8" height="6" rx="3" fill="#E8B33C" opacity="1.0"/>
+<text x="32" y="111" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF7">Python</text>
+<text x="588" y="111" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA1BC">34.5%</text>
+<rect x="32" y="118" width="552" height="6" rx="3" fill="#1B2940"/>
+<rect x="32" y="118" width="190.6" height="6" rx="3" fill="#E8B33C" opacity="0.84"/>
+<text x="32" y="138" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF7">CSS</text>
+<text x="588" y="138" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA1BC">10.2%</text>
+<rect x="32" y="145" width="552" height="6" rx="3" fill="#1B2940"/>
+<rect x="32" y="145" width="56.3" height="6" rx="3" fill="#E8B33C" opacity="0.68"/>
+<text x="32" y="165" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF7">HTML</text>
+<text x="588" y="165" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA1BC">7.7%</text>
+<rect x="32" y="172" width="552" height="6" rx="3" fill="#1B2940"/>
+<rect x="32" y="172" width="42.3" height="6" rx="3" fill="#E8B33C" opacity="0.52"/>
+<text x="32" y="192" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E6EDF7">PLpgSQL</text>
+<text x="588" y="192" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#8FA1BC">1.1%</text>
+<rect x="32" y="199" width="552" height="6" rx="3" fill="#1B2940"/>
+<rect x="32" y="199" width="6.0" height="6" rx="3" fill="#E8B33C" opacity="0.36"/>
+</svg>
