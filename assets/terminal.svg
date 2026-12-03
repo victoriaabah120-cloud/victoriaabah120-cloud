@@ -14,32 +14,32 @@
   <path d="M0.5 16 A16 16 0 0 1 16.5 0.5 H783.5 A16 16 0 0 1 799.5 16 V48 H0.5 Z" fill="url(#termBar)"/>
   <line x1="0.5" y1="48" x2="799.5" y2="48" stroke="#22314B"/>
 
-  <circle cx="30" cy="25" r="6" fill="#E8B33C" opacity="0.85"/>
+  <circle cx="30" cy="25" r="6" fill="#34D399" opacity="0.85"/>
   <circle cx="52" cy="25" r="6" fill="#3A4A66"/>
   <circle cx="74" cy="25" r="6" fill="#3A4A66"/>
 
   <text x="400" y="30" text-anchor="middle" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="13" fill="#8FA1BC">victoria@github: ~/profile</text>
 
   <g font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="17">
-    <text x="32" y="84" fill="#E8B33C">$ <tspan fill="#E6EDF7">whoami</tspan></text>
+    <text x="32" y="84" fill="#34D399">$ <tspan fill="#E6EDF7">whoami</tspan></text>
     <text x="32" y="108" fill="#A9B8CE">victoria abah</text>
     <text x="32" y="132" fill="#A9B8CE">software engineer  ·  python developer  ·  ai engineer</text>
 
-    <text x="32" y="166" fill="#E8B33C">$ <tspan fill="#E6EDF7">cat focus.txt</tspan></text>
+    <text x="32" y="166" fill="#34D399">$ <tspan fill="#E6EDF7">cat focus.txt</tspan></text>
     <text x="32" y="190" fill="#A9B8CE">AI products end to end: FastAPI services,</text>
     <text x="32" y="214" fill="#A9B8CE">Supabase data layers, retrieval pipelines</text>
     <text x="32" y="238" fill="#A9B8CE">and interfaces people can actually use.</text>
 
-    <text x="32" y="272" fill="#E8B33C">$ <tspan fill="#E6EDF7">ls projects/</tspan></text>
+    <text x="32" y="272" fill="#34D399">$ <tspan fill="#E6EDF7">ls projects/</tspan></text>
     <text x="32" y="296" fill="#E6EDF7">pathsync<tspan fill="#3A4A66">/</tspan>  vicora-ai<tspan fill="#3A4A66">/</tspan>  studyforge<tspan fill="#3A4A66">/</tspan>  rag-chatbot<tspan fill="#3A4A66">/</tspan></text>
     <text x="32" y="320" fill="#E6EDF7">campusflow<tspan fill="#3A4A66">/</tspan>  shrine-runner<tspan fill="#3A4A66">/</tspan></text>
 
-    <text x="32" y="354" fill="#E8B33C">$ <tspan fill="#E6EDF7">git status</tspan></text>
-    <text x="32" y="378" fill="#A9B8CE">on branch <tspan fill="#E8B33C">main</tspan>  ·  always shipping</text>
+    <text x="32" y="354" fill="#34D399">$ <tspan fill="#E6EDF7">git status</tspan></text>
+    <text x="32" y="378" fill="#A9B8CE">on branch <tspan fill="#34D399">main</tspan>  ·  always shipping</text>
   </g>
 
-  <text x="32" y="408" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="17" fill="#E8B33C">$</text>
-  <rect x="50" y="394" width="10" height="18" fill="#E8B33C">
+  <text x="32" y="408" font-family="'SF Mono', 'JetBrains Mono', Consolas, 'Courier New', monospace" font-size="17" fill="#34D399">$</text>
+  <rect x="50" y="394" width="10" height="18" fill="#34D399">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
   </rect>
 </svg>
