@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-label="DAILY ACTIVITY">
 <rect x="0.5" y="0.5" width="619" height="259" rx="18" fill="#101A2B" stroke="#22314B"/>
-<text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#E8B33C">DAILY ACTIVITY</text>
-<rect x="32" y="55" width="30" height="3" rx="1.5" fill="#E8B33C"/>
+<text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#34D399">DAILY ACTIVITY</text>
+<rect x="32" y="55" width="30" height="3" rx="1.5" fill="#34D399"/>
 <text x="588" y="44" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4" fill="#8FA1BC">UPDATED 03 DEC 2026</text>
-<rect x="32.0" y="201.9" width="11.4" height="10.1" rx="3" fill="#E8B33C" opacity="0.50"/>
-<rect x="50.4" y="205.2" width="11.4" height="6.8" rx="3" fill="#E8B33C" opacity="0.48"/>
-<rect x="68.8" y="134.4" width="11.4" height="77.6" rx="3" fill="#E8B33C" opacity="0.85"/>
+<rect x="32.0" y="201.9" width="11.4" height="10.1" rx="3" fill="#34D399" opacity="0.50"/>
+<rect x="50.4" y="205.2" width="11.4" height="6.8" rx="3" fill="#34D399" opacity="0.48"/>
+<rect x="68.8" y="134.4" width="11.4" height="77.6" rx="3" fill="#34D399" opacity="0.85"/>
 <rect x="87.2" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="105.6" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="124.0" y="201.9" width="11.4" height="10.1" rx="3" fill="#E8B33C" opacity="0.50"/>
-<rect x="142.4" y="205.2" width="11.4" height="6.8" rx="3" fill="#E8B33C" opacity="0.48"/>
+<rect x="124.0" y="201.9" width="11.4" height="10.1" rx="3" fill="#34D399" opacity="0.50"/>
+<rect x="142.4" y="205.2" width="11.4" height="6.8" rx="3" fill="#34D399" opacity="0.48"/>
 <rect x="160.8" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="179.2" y="191.8" width="11.4" height="20.2" rx="3" fill="#E8B33C" opacity="0.55"/>
+<rect x="179.2" y="191.8" width="11.4" height="20.2" rx="3" fill="#34D399" opacity="0.55"/>
 <rect x="197.6" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="216.0" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="234.4" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="252.8" y="195.1" width="11.4" height="16.9" rx="3" fill="#E8B33C" opacity="0.54"/>
+<rect x="252.8" y="195.1" width="11.4" height="16.9" rx="3" fill="#34D399" opacity="0.54"/>
 <rect x="271.2" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="289.6" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="308.0" y="181.6" width="11.4" height="30.4" rx="3" fill="#E8B33C" opacity="0.60"/>
-<rect x="326.4" y="201.9" width="11.4" height="10.1" rx="3" fill="#E8B33C" opacity="0.50"/>
+<rect x="308.0" y="181.6" width="11.4" height="30.4" rx="3" fill="#34D399" opacity="0.60"/>
+<rect x="326.4" y="201.9" width="11.4" height="10.1" rx="3" fill="#34D399" opacity="0.50"/>
 <rect x="344.8" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="363.2" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="381.6" y="185.0" width="11.4" height="27.0" rx="3" fill="#E8B33C" opacity="0.59"/>
-<rect x="400.0" y="168.1" width="11.4" height="43.9" rx="3" fill="#E8B33C" opacity="0.67"/>
-<rect x="418.4" y="164.8" width="11.4" height="47.2" rx="3" fill="#E8B33C" opacity="0.69"/>
-<rect x="436.8" y="104.0" width="11.4" height="108.0" rx="3" fill="#E8B33C" opacity="1.00"/>
-<rect x="455.2" y="188.4" width="11.4" height="23.6" rx="3" fill="#E8B33C" opacity="0.57"/>
+<rect x="381.6" y="185.0" width="11.4" height="27.0" rx="3" fill="#34D399" opacity="0.59"/>
+<rect x="400.0" y="168.1" width="11.4" height="43.9" rx="3" fill="#34D399" opacity="0.67"/>
+<rect x="418.4" y="164.8" width="11.4" height="47.2" rx="3" fill="#34D399" opacity="0.69"/>
+<rect x="436.8" y="104.0" width="11.4" height="108.0" rx="3" fill="#34D399" opacity="1.00"/>
+<rect x="455.2" y="171.5" width="11.4" height="40.5" rx="3" fill="#34D399" opacity="0.66"/>
 <rect x="473.6" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="492.0" y="208.6" width="11.4" height="3.4" rx="3" fill="#E8B33C" opacity="0.47"/>
-<rect x="510.4" y="201.9" width="11.4" height="10.1" rx="3" fill="#E8B33C" opacity="0.50"/>
+<rect x="492.0" y="208.6" width="11.4" height="3.4" rx="3" fill="#34D399" opacity="0.47"/>
+<rect x="510.4" y="201.9" width="11.4" height="10.1" rx="3" fill="#34D399" opacity="0.50"/>
 <rect x="528.8" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="547.2" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="565.6" y="147.9" width="11.4" height="64.1" rx="3" fill="#E8B33C" opacity="0.78"/>
+<rect x="565.6" y="141.1" width="11.4" height="70.9" rx="3" fill="#34D399" opacity="0.81"/>
 <line x1="32" y1="212.0" x2="584" y2="212.0" stroke="#22314B"/>
 <text x="32" y="236" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">Nov 4</text>
 <text x="588" y="236" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">Dec 3</text>
-<text x="308" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">153 in 30 days · peak 32</text>
+<text x="308" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">160 in 30 days · peak 32</text>
 </svg>
