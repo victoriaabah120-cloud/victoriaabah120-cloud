@@ -4,24 +4,13 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="250" align="center" valign="middle">
-      <img src="assets/profile.png" width="200" alt="Portrait of Victoria Abah" />
-    </td>
-    <td valign="middle">
-
-### Hi, I'm Victoria Abah
+## Hi, I'm Victoria Abah
 
 I'm a software engineer and AI developer. I build products end to end: a Python and FastAPI backend, a data layer that holds up under real use, and an interface people can pick up without instructions.
 
 Most of my work sits where AI meets product: retrieval pipelines that answer questions from real documents, language model features that stay grounded in the source material, and the authentication, storage and deployment work that turns a demo into something people can actually use.
 
 I learn by shipping. Every project below is one I designed and built myself.
-
-</td>
-  </tr>
-</table>
 
 ## 🛠️ Tech Stack
 
