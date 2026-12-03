@@ -6,8 +6,8 @@
       <stop offset="1" stop-color="#0A1526"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0" r="0.8">
-      <stop offset="0" stop-color="#E8B33C" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#E8B33C" stop-opacity="0"/>
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="1.4" cy="1.4" r="1.1" fill="#2A3B57" opacity="0.5"/>
@@ -17,12 +17,12 @@
   <rect width="1280" height="300" fill="url(#bg)"/>
   <rect width="1280" height="300" fill="url(#dots)"/>
   <rect width="1280" height="300" fill="url(#glow)"/>
-  <rect x="0" y="0" width="1280" height="3" fill="#E8B33C"/>
+  <rect x="0" y="0" width="1280" height="3" fill="#34D399"/>
 
-  <path d="M40 34 h56 M40 34 v56" stroke="#E8B33C" stroke-width="2" fill="none" opacity="0.5"/>
-  <path d="M1240 266 h-56 M1240 266 v-56" stroke="#E8B33C" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M40 34 h56 M40 34 v56" stroke="#34D399" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M1240 266 h-56 M1240 266 v-56" stroke="#34D399" stroke-width="2" fill="none" opacity="0.5"/>
 
-  <rect x="608" y="82" width="64" height="3" rx="1.5" fill="#E8B33C"/>
+  <rect x="608" y="82" width="64" height="3" rx="1.5" fill="#34D399"/>
 
   <text x="640" y="164" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="9" fill="#F7FAFF">VICTORIA ABAH</text>
 
