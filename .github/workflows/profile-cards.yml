@@ -35,12 +35,24 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/card-*.svg
-          if git diff --staged --quiet; then
-            echo "Cards are already up to date."
-          else
+          for attempt in 1 2 3; do
+            # Start from the latest main so a concurrent commit cannot block the push,
+            # then regenerate against it so the cards always match the current data.
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/generate_cards.py
+            git add assets/card-*.svg
+            if git diff --staged --quiet; then
+              echo "Cards are already up to date."
+              exit 0
+            fi
             git commit -m "chore: refresh profile data cards"
-            # Rebase in case main moved while this run was working.
-            git pull --rebase --autostash origin main
-            git push
-          fi
+            if git push origin HEAD:main; then
+              echo "Published the refreshed cards."
+              exit 0
+            fi
+            echo "Push rejected, retrying (attempt $attempt)."
+            sleep 5
+          done
+          echo "Could not publish the refreshed cards." >&2
+          exit 1
