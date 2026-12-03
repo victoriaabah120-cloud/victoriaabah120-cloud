@@ -81,7 +81,7 @@ I learn by shipping. Every project below is one I designed, built and deployed m
 
 </div>
 
-<sub>These cards are generated from live GitHub data and refreshed automatically every day by a scheduled workflow in this repository.</sub>
+<sub>These cards are generated from live GitHub data by <code>scripts/generate_cards.py</code> in this repository, and can be regenerated at any time.</sub>
 
 ## 🌱 Current Focus
 
