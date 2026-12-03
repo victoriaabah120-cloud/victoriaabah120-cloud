@@ -3,7 +3,7 @@
 <text x="32" y="44" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#E8B33C">OVERVIEW</text>
 <rect x="32" y="55" width="30" height="3" rx="1.5" fill="#E8B33C"/>
 <text x="588" y="44" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" letter-spacing="1.4" fill="#8FA1BC">UPDATED 03 DEC 2026</text>
-<text x="120" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">223</text>
+<text x="120" y="134" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#E6EDF7">214</text>
 <text x="120" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.8" fill="#E8B33C">CONTRIBUTIONS</text>
 <text x="120" y="190" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="1.2" fill="#8FA1BC">LAST 12 MONTHS</text>
 <line x1="215" y1="112" x2="215" y2="200" stroke="#22314B"/>
