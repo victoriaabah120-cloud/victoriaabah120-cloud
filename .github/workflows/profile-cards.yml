@@ -40,5 +40,7 @@ jobs:
             echo "Cards are already up to date."
           else
             git commit -m "chore: refresh profile data cards"
+            # Rebase in case main moved while this run was working.
+            git pull --rebase --autostash origin main
             git push
           fi
