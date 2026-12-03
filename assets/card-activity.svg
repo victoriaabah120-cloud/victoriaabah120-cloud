@@ -32,9 +32,9 @@
 <rect x="510.4" y="201.9" width="11.4" height="10.1" rx="3" fill="#E8B33C" opacity="0.50"/>
 <rect x="528.8" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
 <rect x="547.2" y="210.0" width="11.4" height="2" rx="1" fill="#1B2940"/>
-<rect x="565.6" y="154.6" width="11.4" height="57.4" rx="3" fill="#E8B33C" opacity="0.74"/>
+<rect x="565.6" y="147.9" width="11.4" height="64.1" rx="3" fill="#E8B33C" opacity="0.78"/>
 <line x1="32" y1="212.0" x2="584" y2="212.0" stroke="#22314B"/>
 <text x="32" y="236" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">Nov 4</text>
 <text x="588" y="236" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">Dec 3</text>
-<text x="308" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">151 in 30 days · peak 32</text>
+<text x="308" y="236" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA1BC">153 in 30 days · peak 32</text>
 </svg>
